@@ -61,12 +61,10 @@ module.exports = {
       {
         host: "https://serenetia.com",
         port: 80,
-        password: "https://dsc.gg",
+        password: "https://dsc.gg/ajidevserver",
         id: "Serenetia Node",
         secure: false,
       },
-    ],
-
     ],
   },
 
