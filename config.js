@@ -59,20 +59,21 @@ module.exports = {
     // Refer to https://github.com/freyacodes/Lavalink to host your own lavalink server
     LAVALINK_NODES: [
       {
-        host: "v3.lavalink.rocks",
-        port: 443,
-        password: "horizxon.tech",
-        id: "Rocks V3",
-        secure: true,
-      },
-      {
         host: "lavalinkv3.serenetia.com",
         port: 443,
         password: "https://dsc.gg/ajidevserver",
-        id: "Serenetia V3 SSL",
+        id: "Serenetia V3",
+        secure: true,
+      },
+      {
+        host: "lavalink.serenetia.com",
+        port: 443,
+        password: "dsc.gg/ajidevserver",
+        id: "Serenetia Combined",
         secure: true,
       },
     ],
+
 
   },
 
